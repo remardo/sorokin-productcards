@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.png
+design-before.json
+design-after.json
+
+qa*.mjs
+debug.mjs
+qa-export.zip
