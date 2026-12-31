@@ -8,3 +8,6 @@ design-after.json
 qa*.mjs
 debug.mjs
 qa-export.zip
+
+!public/blog/
+!public/blog/**
